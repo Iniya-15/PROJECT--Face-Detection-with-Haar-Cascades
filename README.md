@@ -119,12 +119,25 @@ plt.title("Eyes in Group Image")
 plt.show()
 ```
 ## Output
-<img width="440" height="435" alt="image" src="https://github.com/user-attachments/assets/9b66f16b-3618-4609-9845-b33801657058" />
-<img width="566" height="371" alt="image" src="https://github.com/user-attachments/assets/0b9e4835-f1ea-4377-b94d-0aee163979be" />
-<img width="440" height="435" alt="image" src="https://github.com/user-attachments/assets/2283bceb-abce-4417-815a-781e7686725c" />
-<img width="566" height="371" alt="image" src="https://github.com/user-attachments/assets/2a0b9f2d-6936-4af8-9cfc-ff6844323b5b" />
-<img width="440" height="435" alt="image" src="https://github.com/user-attachments/assets/a2aa7886-66e9-4759-b5bd-169cc20333fc" />
-<img width="566" height="371" alt="image" src="https://github.com/user-attachments/assets/629862f2-2b2a-41ac-963e-2d0f6d9432de" />
+<img width="489" height="516" alt="image" src="https://github.com/user-attachments/assets/e517a588-0fa0-4c10-b642-241cd20d8ae2" />
+
+<img width="582" height="513" alt="image" src="https://github.com/user-attachments/assets/b5f086df-bb14-48fd-aba0-b581ba19ccd9" />
+
+<img width="562" height="524" alt="Screenshot 2026-06-05 094553" src="https://github.com/user-attachments/assets/c782e3d0-b006-4b9e-9215-496886d1062c" />
+
+<img width="585" height="529" alt="image" src="https://github.com/user-attachments/assets/663121b3-7a8d-4c2d-8dda-d7e2ddc51388" />
+
+<img width="511" height="513" alt="image" src="https://github.com/user-attachments/assets/d9b989e7-c311-4a3c-85f6-10a0165bf9a8" />
+
+<img width="476" height="521" alt="image" src="https://github.com/user-attachments/assets/a5b90619-9f0f-4692-8d02-f6bb3daec427" />
+
+<img width="432" height="516" alt="image" src="https://github.com/user-attachments/assets/e7c7466e-08ef-49c9-b1cd-d22749438776" />
+
+<img width="486" height="531" alt="image" src="https://github.com/user-attachments/assets/84f8a50c-c147-426e-920a-992d21ffae3d" />
+
+<img width="553" height="532" alt="image" src="https://github.com/user-attachments/assets/f706d9e2-7d97-4216-9199-a622b9b60652" />
+
+<img width="715" height="533" alt="image" src="https://github.com/user-attachments/assets/7b52415e-660a-4c3a-b6a2-7e5b4d638b12" />
 
 
 ## Result
